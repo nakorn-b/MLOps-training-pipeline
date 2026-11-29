@@ -1,5 +1,7 @@
-name: data/cifar10-mini
-on: pull_request
+name: CI
+on: 
+  push:
+    branches: [develop, "feature/**"]
 
 jobs:
   lint:
