@@ -1,11 +1,13 @@
 import mlflow
-from pipeline.config import Config
+import numpy as np
+import pandas as pd
+from PIL import Image
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, precision_recall_fscore_support
+
+from pipeline.config import Config
 from trainers.base import Trainer
-import pandas as pd
-import numpy as np
-from PIL import Image
+
 
 def load_split(df: pd.DataFrame, split: str):
     rows = df[df['split'] == split]

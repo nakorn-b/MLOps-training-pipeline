@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
-from PIL import Image
 import yaml
+from PIL import Image
 from prefect.testing.utilities import prefect_test_harness
 
 

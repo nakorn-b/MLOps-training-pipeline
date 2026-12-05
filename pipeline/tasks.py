@@ -1,10 +1,15 @@
 """Pipeline steps. Signatures are bare on purpose: arguments are not decided yet."""
 
-from dotenv import load_dotenv
-from prefect import task, get_run_logger
+from pathlib import Path
 
-from pipeline.config import Config
+import mlflow
+import numpy as np
+import pandas as pd
 import yaml
+from dotenv import load_dotenv
+from matplotlib.figure import Figure
+from mlflow import MlflowClient
+from prefect import get_run_logger, task
 from sklearn.metrics import (
     accuracy_score,
     precision_recall_fscore_support,
@@ -13,13 +18,9 @@ from sklearn.metrics import (
 )
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import label_binarize
-from matplotlib.figure import Figure
-import numpy as np
-from pathlib import Path
-import pandas as pd
+
+from pipeline.config import Config
 from trainers.base import Trainer
-import mlflow
-from mlflow import MlflowClient
 
 load_dotenv()
 

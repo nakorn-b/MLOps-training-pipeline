@@ -1,5 +1,5 @@
 from pipeline.config import Config
-from trainers import DinoTrainer, Trainer, YoloTrainer, LogisticRegressionTrainer
+from trainers import DinoTrainer, LogisticRegressionTrainer, Trainer, YoloTrainer
 
 # Maps the YAML `model.name` to a Trainer class. Classes, not instances:
 # only the requested trainer is ever constructed.
