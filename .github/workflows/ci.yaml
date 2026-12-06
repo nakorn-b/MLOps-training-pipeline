@@ -20,4 +20,4 @@ jobs:
       - name: Test training flow
         run: uv run pytest tests/test_train_pipeline.py -v
       - name: Test champion promotion
-        run: uv urn pytest tests/test_champion.py -v
+        run: uv run pytest tests/test_champion.py -v
