@@ -19,7 +19,5 @@ jobs:
       - run: uv sync --locked
       - name: Test training flow
         run: uv run pytest tests/test_train_pipeline.py -v
-
-      # - name: Test champion promotion
-      #   if: ${{ !cancelled() }}         # run even if the training test failed
-      #   run: uv run pytest tests/test_champion.py -v
+      - name: Test champion promotion
+        run: uv urn pytest tests/test_champion.py -v
