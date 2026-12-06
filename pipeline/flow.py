@@ -1,13 +1,14 @@
-from model_factory import get_trainer
-from prefect import flow
-
-from pipeline import tasks
-import pandas as pd
-import mlflow
 import os
 from datetime import datetime
 
+import mlflow
+import pandas as pd
+from prefect import flow
+
+from model_factory import get_trainer
+from pipeline import tasks
 from trainers.base import Trainer
+
 
 @flow
 def train(config_path: str):
